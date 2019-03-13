@@ -13,4 +13,12 @@ Es decir, un protocolo de enrrutamiento es la utilización o aplicación de un a
 comunicación entre: Router - Dispositivo Secundario, por medio de hardware o software.  
 ````
 
+## Tipos de Enrrutamiento:
+
+Existen dos tipos principales de enrrutamiento, los cuales se denominan en tipo A y B. En el tipo A poseemos dos subcategorias:
+
+*Interior: RIP, IGRP, [EIGRP]() y [OSPF]().
+*Exterior: BGP y EGP.
+
+
  
