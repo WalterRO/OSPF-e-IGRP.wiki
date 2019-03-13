@@ -1,7 +1,7 @@
 # Integrantes encargados del desarrollo:
 
 * Luis Antonio Solís García
-* Walter Rodriguez Obando
+* Walter Rodriguez Obando Peraza
 * Lilliana Boza
 
 ```
