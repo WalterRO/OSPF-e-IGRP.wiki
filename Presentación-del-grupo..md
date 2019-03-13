@@ -1,4 +1,4 @@
-Para los participes o personas encargadas del desarollo de dicha wiKi es un honor presentarles el desarrollo de la misma, la cual enfocada acerca de los protocolos de enrrutamiento OSPF e IGRP. Por lo cual a continuación se realiza la mención de dichas personas.
+Para los participes o personas encargadas del desarollo de dicha wiKi es un honor presentarles el desarrollo de la misma, la cual enfocada acerca de los protocolos de enrrutamiento OSPF e IGRP. A continuación se realiza la mención de dichas personas.
 
 # Integrantes encargados del desarrollo:
 
@@ -6,6 +6,8 @@ Para los participes o personas encargadas del desarollo de dicha wiKi es un hono
 
 * **Walter Rodriguez Obando Peraza**
 * **Lilliana Boza**
+
+
 
 ```
 Dicha WiKi se encuentra desarollada acerca de los protocolos de enrrutamiento OSPF e IGRP.
