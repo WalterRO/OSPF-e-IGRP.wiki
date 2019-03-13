@@ -17,8 +17,9 @@ comunicación entre: Router - Dispositivo Secundario, por medio de hardware o so
 
 Existen dos tipos principales de enrrutamiento, los cuales se denominan en tipo A y B. En el tipo A poseemos dos subcategorias:
 
-*Interior: RIP, IGRP, [EIGRP]() y [OSPF]().
-*Exterior: BGP y EGP.
+* Interior: RIP, IGRP, EIGRP y OSPF.
+* Exterior: BGP y EGP.
 
+Como pudimos observar en la subcategoria ¨Interior¨ poseemos los dos protocolos en los cuales deseamos desarrollar y mejorar nuestro conocimiento.
 
  
