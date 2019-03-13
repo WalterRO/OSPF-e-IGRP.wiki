@@ -1,101 +1,15 @@
-# Título del Proyecto
+# Protocolos de enrrutamiento OSPF e EIGRP
 
-_Acá va un párrafo que describa lo que es el proyecto_
+Primeramente antes de poder mencionar o desarrollar cada uno de los protocolos deseados, es neccesario establecer las bases para cada uno de los conceptos que serán empleados en dicho documento. Por está misma razón establecemos de antemano los conceptos basicos que nos permitiran recordar o tener presente las condiciones neccesarias para conceptos más avanzados.
+Por dicha razón mencionamos seguidamente dichos conceptos basicos:
 
-## Comenzando 🚀
+## Protocolo de enrrutamiento, concepto general:
 
-_Estas instrucciones te permitirán obtener una copia del proyecto en funcionamiento en tu máquina local para propósitos de desarrollo y pruebas._
+Cuando mencionamos o hablamos de protocolos de enrrutamiento podemos realizar la analogia con un manual de pasos a seguir, el cual se compone de ¨condiciones¨, ¨reglas¨, ¨mecanismos de segundo plano¨ y de otras metodos que nos permiten actuar o desarrollar la actividad de la manera correcta y por tanto la función para el cual fue creado. 
 
-Mira **Deployment** para conocer como desplegar el proyecto.
+Por lo cual cuando utilizamos o interactuamos con la red cada router posee ciertas reglas de comunicación para crear el enlace con otros dispositivos, las cuales permiten un funcionamiento correcto y permiten la obtencion de un mayor rendimiento. Esta comunicación se realiza con un tomo estructural que permite conocer con precision la fuente y destino de la misma, entre otros datos.
+````
+Es decir, un protocolo de enrrutamiento es la utilización o aplicación de un algoritmo de comunicación entre (router - dispositivo secundario) por medio de hardsore o software.  
+````
 
-
-### Pre-requisitos 📋
-
-_Que cosas necesitas para instalar el software y como instalarlas_
-
-```
-Da un ejemplo
-```
-
-### Instalación 🔧
-
-_Una serie de ejemplos paso a paso que te dice lo que debes ejecutar para tener un entorno de desarrollo ejecutandose_
-
-_Dí cómo será ese paso_
-
-```
-Da un ejemplo
-```
-
-_Y repite_
-
-```
-hasta finalizar
-```
-
-_Finaliza con un ejemplo de cómo obtener datos del sistema o como usarlos para una pequeña demo_
-
-## Ejecutando las pruebas ⚙️
-
-_Explica como ejecutar las pruebas automatizadas para este sistema_
-
-### Analice las pruebas end-to-end 🔩
-
-_Explica que verifican estas pruebas y por qué_
-
-```
-Da un ejemplo
-```
-
-### Y las pruebas de estilo de codificación ⌨️
-
-_Explica que verifican estas pruebas y por qué_
-
-```
-Da un ejemplo
-```
-
-## Deployment 📦
-
-_Agrega notas adicionales sobre como hacer deploy_
-
-## Construido con 🛠️
-
-_Menciona las herramientas que utilizaste para crear tu proyecto_
-
-* [Dropwizard](http://www.dropwizard.io/1.0.2/docs/) - El framework web usado
-* [Maven](https://maven.apache.org/) - Manejador de dependencias
-* [ROME](https://rometools.github.io/rome/) - Usado para generar RSS
-
-## Contribuyendo 🖇️
-
-Por favor lee el [CONTRIBUTING.md](https://gist.github.com/villanuevand/xxxxxx) para detalles de nuestro código de conducta, y el proceso para enviarnos pull requests.
-
-## Versionado 📌
-
-Usamos [SemVer](http://semver.org/) para el versionado. Para todas las versiones disponibles, mira los [tags en este repositorio](https://github.com/tu/proyecto/tags).
-
-## Autores ✒️
-
-_Menciona a todos aquellos que ayudaron a levantar el proyecto desde sus inicios_
-
-* **Andrés Villanueva** - *Trabajo Inicial* - [villanuevand](https://github.com/villanuevand)
-* **Fulanito Detal** - *Documentación* - [fulanitodetal](#fulanito-de-tal)
-
-También puedes mirar la lista de todos los [contribuyentes](https://github.com/your/project/contributors) quíenes han participado en este proyecto. 
-
-## Licencia 📄
-
-Este proyecto está bajo la Licencia (Tu Licencia) - mira el archivo [LICENSE.md](LICENSE.md) para detalles
-
-## Expresiones de Gratitud 🎁
-
-* Comenta a otros sobre este proyecto 📢
-* Invita una cerveza 🍺 a alguien del equipo. 
-* Da las gracias públicamente 🤓.
-* etc.
-
-
-
----
-⌨️ con ❤️ por [Villanuevand](https://github.com/Villanuevand) 😊
+ 
