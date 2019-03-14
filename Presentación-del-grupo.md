@@ -1,4 +1,4 @@
-Para los participes o personas encargadas del desarollo de dicha wiKi es un honor presentarles el desarrollo de la misma, la cual enfocada acerca de los protocolos de enrrutamiento OSPF e EIGRP. A continuación se realiza la mención de dichas personas.
+Para los participes o personas encargadas del desarollo de dicha WiKi es un honor presentarles el desarrollo de la misma, la cual enfocada acerca de los protocolos de enrrutamiento OSPF e EIGRP. A continuación se realiza la mención de dichas personas.
 
 # Integrantes encargados del desarrollo:
 
