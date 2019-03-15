@@ -1,8 +1,11 @@
 ## Fortalezas del algoritmo
 <div align="justify">
 * Una de sus mayores fortalezas es que el protocolo es DUAL, distribuye la computación de routing entre varios routers.
+
 * El algoritmo DUAL se utiliza para asegurar una red libre de bucles. El FS es escogido sólo porque tiene una métrica menor.
+
 * EIGRP envía actualizaciones parciales no periódicas. Esto significa que cuando hay un cambio se envía la actualización con únicamente la información que ha sido modificada. 
+
 * EIGRP utiliza RTP para garantizar la entrega, esencialmente cuando las actualizaciones de routing no son periódicas. 
 * El criterio para seleccionar las rutas primarias y de backup en la tabla topológica y en la tabla de routing aseguran que las rutas están libre de bucles. Las rutas están libres de bucles porque al escoger el Successor cogeremos el de menor métrica y el Feassible Successor será el de menor métrica del vecino.
 * EIGRP es un protocolo moderno que permite la utilización de las más recientes topologías como por ejemplo NBMA.
