@@ -16,7 +16,7 @@
 * Ya que EIGRP fue diseñado para el hardware en el cual corre, la configuración del mismo es muy sencilla y requiere menos consideraciones de diseño que OSPF.
 
 ## Ejemplo de implementación de cada algoritmo
-# Algoritmo dual 
+### Algoritmo dual 
 El diagrama de red que se muestra a continuación ilustra el modo en que DUAL converge. El ejemplo hace hincapié sólo en el destino N. Cada nodo muestra su coste a N (en los saltos). Las flechas muestran el sucesor del nodo. Entonces, por ejemplo, C usa A para llegar a N y el costo es 2.
 
 <div align="center"> 
