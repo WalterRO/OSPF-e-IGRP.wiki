@@ -1,5 +1,6 @@
 ## Fortalezas del algoritmo
 <div align="justify">
+
 * Una de sus mayores fortalezas es que el protocolo es DUAL, distribuye la computación de routing entre varios routers.
 
 * El algoritmo DUAL se utiliza para asegurar una red libre de bucles. El FS es escogido sólo porque tiene una métrica menor.
