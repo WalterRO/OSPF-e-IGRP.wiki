@@ -29,5 +29,5 @@ Si se produce un error en el link entre A y B, B envía una consulta informando 
 Hagamos que un cálculo de ruta tenga lugar. En este escenario, supongamos que el link entre A y C falla. C determina que perdió a su sucesor y que no tiene a otros posibles sucesores. D no se considera un sucesor factible debido a que su métrica promocionada (3) es mayor al actual costo C (2) para alcanzar el destino N. C debe realizar un cálculo de ruta para el destino N. C envía una petición a su único vecino D. D responde ya que su sucesor no se modificó. D no necesita realizar un cálculo de ruta. Cuando el C recibe la contestación que sabe que todos los vecinos han procesado las noticias sobre el error al N. en este momento, el C puede elegir su nuevo sucesor factible D con un coste de (4) para alcanzar el destino N. Observe que A y B eran inafectados por el cambio de la topología y D necesitó contestar simplemente al C.
 
 ## Ejemplo en Packet Tracer
-
-[![Protocolo EIGRP](http://i66.tinypic.com/r2na04.jpg)](https://www.youtube.com/watch?v=pS7bOox5kE4)
+A continuación se adjunta un video 
+[![Protocolo EIGRP](http://i64.tinypic.com/16c3ozp.jpg)](https://www.youtube.com/watch?v=pS7bOox5kE4)
